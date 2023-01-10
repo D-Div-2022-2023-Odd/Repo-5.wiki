@@ -70,11 +70,3 @@ sl.no | roll no | srn no | name | mobile no | e mail id
 
 
 
-</body>
-
-</html>
-sl.no	roll no	srn no	name	mobile no	e mail id
-1	435	01FE22BAR035	Paroksh Hooli	9380322920	[01fe22bar035@kletech.ac.in](mailto:01fe22bar035@kletech.ac.in)
-2	430	01FE22BME121	Sagar Chavan	9590221873	[0fe122bme121@kletech.ac.in](mailto:0fe122bme121@kletech.ac.in)
-3	428	01FE22BME119	Preetm Yemmi	9741079569	[01fe22bme119@kletech.ac.in](mailto:01fe22bme119@kletech.ac.in)
-4	410	01fe22bcv079	Pradeep Rajolli	6362404944	[01fe22bcv079@kletech.ac.in](mailto:01fe22bcv079@kletech.ac.in)
