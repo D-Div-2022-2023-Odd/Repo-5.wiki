@@ -3,4 +3,6 @@
 
 ## FUNCTION CLUSTRING
 ![image](https://user-images.githubusercontent.com/120158743/211491240-7dabd3a1-cb01-4b55-83fe-8a6de5ee1dbe.png)
+### MARPHOLOGICAL CHART
+https://d.docs.live.net/fce489a60d2c1174/Documents/morphological%20chart.docx
 
