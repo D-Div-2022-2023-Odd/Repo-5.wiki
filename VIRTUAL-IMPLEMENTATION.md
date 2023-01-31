@@ -6,3 +6,8 @@ FLOW CHART
 CIRCUITE DIAGRAM
 ![CIRCUTE](https://user-images.githubusercontent.com/120158743/215700775-1fade37e-bb33-462b-b7f4-da713fa8f086.png)
 
+
+3D Modelling system
+
+![Screenshot (5)](https://user-images.githubusercontent.com/120158743/215721921-72168fd4-bdb2-42bf-8361-e97f9f518f87.png)
+
