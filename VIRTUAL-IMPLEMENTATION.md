@@ -13,3 +13,13 @@ CIRCUITE DIAGRAM
 
 bill of material
 ![Screenshot (6)](https://user-images.githubusercontent.com/120158743/215724338-9a38070f-7bc4-437a-9c58-463db4dd3b2d.png)
+
+## 02 SHOE POLISHING UNIT
+Cicute diagram
+![WhatsApp Image 2023-01-31 at 14 44 04](https://user-images.githubusercontent.com/120158743/215725191-147ffe3b-9491-4ee7-ae9d-ae282838dff0.jpg)
+
+
+bill of material
+![WhatsApp Image 2023-01-31 at 14 55 42](https://user-images.githubusercontent.com/120158743/215725315-fe142346-af36-4900-8fda-de64a582b57a.jpg)
+
+
