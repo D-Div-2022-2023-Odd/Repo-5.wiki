@@ -22,5 +22,10 @@ Cicute diagram
 bill of material
 ![WhatsApp Image 2023-01-31 at 14 55 42](https://user-images.githubusercontent.com/120158743/215725315-fe142346-af36-4900-8fda-de64a582b57a.jpg)
 
+3>
 circuit diagram( Ir Sensor)
 ![image](https://user-images.githubusercontent.com/120296738/215769348-c6ab63cd-a369-4639-b0f2-8fbb727ad688.png)
+
+3 D Model
+![image](https://user-images.githubusercontent.com/120296738/215772794-98478460-b339-4f68-a98a-a806b06a10c8.png)
+
