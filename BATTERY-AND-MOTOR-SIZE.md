@@ -1,0 +1,20 @@
+# 6.1 Motor sizing
+## For our course project only 1 DC geared motor is required.
+ 1.  T= μ x M x g x D/2 η Here
+ 2.  μ= Coefficient of Friction
+ 3.  T= Load Torque in N-m (convert it into kg-cm)
+ 4.  D= Diameter of the pulley in m
+ 5.  g= acceleration due to gravity
+ 6.  η= Drive efficiency(assuming it as 0.9)
+ 7.  P= 2 x π x N x T/60 Here
+ 8.  P= Power in watts/min
+ 9.  N= Revolutions per minute(speed)
+10.  T= Load Torque in kg-cm
+
+    
+![bill1](https://user-images.githubusercontent.com/120375672/215780855-3d6b7b1c-9ace-4411-a2f1-6bfdfdd9848d.png)
+
+ 
+ # 6.2 Battery sizing
+ 
+![battery](https://user-images.githubusercontent.com/120375672/215793408-e167f88f-2813-4623-a424-1b8c44190d18.png)
