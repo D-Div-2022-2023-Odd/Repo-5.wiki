@@ -1,4 +1,4 @@
-# SHOE CLEANING UNIT
+# 01 SHOE CLEANING UNIT
 FLOW CHART
 ![flow chart 3](https://user-images.githubusercontent.com/120158743/215700164-57c8df6b-9134-4f67-b0f8-157a28b94b30.png)
 
@@ -11,3 +11,5 @@ CIRCUITE DIAGRAM
 
 ![Screenshot (5)](https://user-images.githubusercontent.com/120158743/215721921-72168fd4-bdb2-42bf-8361-e97f9f518f87.png)
 
+bill of material
+![Screenshot (6)](https://user-images.githubusercontent.com/120158743/215724338-9a38070f-7bc4-437a-9c58-463db4dd3b2d.png)
