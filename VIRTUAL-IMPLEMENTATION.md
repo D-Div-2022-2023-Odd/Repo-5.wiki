@@ -17,5 +17,5 @@ BILL OF MATERIAL
     3D MODEL
 ![image](https://user-images.githubusercontent.com/120296738/215816966-e8415f57-c680-46d8-899d-df4758b8ed27.png)
 CIRCUIT DIAGRAM
-![Screenshot (13)](https://user-images.githubusercontent.com/120296738/215817630-444341bb-8049-445b-b804-12ea928b40c2.png)
+
 
