@@ -20,7 +20,8 @@ BILL OF MATERIAL
 
 CIRCUIT DIAGRAM
 
-![image](https://user-images.githubusercontent.com/120296738/215818026-6e4ce68a-d2f0-4ec3-bd21-e73142d0e085.png)
+![image](https://user-images.githubusercontent.com/120296738/215819800-c455ab93-88ed-4bc2-9cf4-d3faa101cdde.png)
+
 
 bill of materials
 ![image](https://user-images.githubusercontent.com/120296738/215818522-3f1fc771-bc66-4adc-8b03-d48ee50b669c.png)
