@@ -8,3 +8,9 @@ CIRCUTR DIAGRAM
 BILL OF MATERIAL
 ![Screenshot (6)](https://user-images.githubusercontent.com/120158743/215811337-523a9e5e-56f8-488e-8f52-41931d7a0598.png)
 
+## SHOE POLISHING UNIT
+CIRCUT DIAGRAM
+![WhatsApp Image 2023-01-31 at 14 44 04](https://user-images.githubusercontent.com/120158743/215812058-88bf777f-343f-4776-bfee-86765d22c50e.jpg)
+BILL OF MATERIAL
+![WhatsApp Image 2023-01-31 at 14 55 42](https://user-images.githubusercontent.com/120158743/215812296-cda22e95-e6ad-4463-aa99-a2bac89ba647.jpg)
+
