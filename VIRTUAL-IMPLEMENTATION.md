@@ -13,4 +13,6 @@ CIRCUT DIAGRAM
 ![WhatsApp Image 2023-01-31 at 14 44 04](https://user-images.githubusercontent.com/120158743/215812058-88bf777f-343f-4776-bfee-86765d22c50e.jpg)
 BILL OF MATERIAL
 ![WhatsApp Image 2023-01-31 at 14 55 42](https://user-images.githubusercontent.com/120158743/215812296-cda22e95-e6ad-4463-aa99-a2bac89ba647.jpg)
-
+###3 USER INDICATION
+    3D MODEL
+![image](https://user-images.githubusercontent.com/120296738/215816966-e8415f57-c680-46d8-899d-df4758b8ed27.png)
