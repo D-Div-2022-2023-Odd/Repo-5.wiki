@@ -16,6 +16,10 @@ BILL OF MATERIAL
 ###3 USER INDICATION
     3D MODEL
 ![image](https://user-images.githubusercontent.com/120296738/215816966-e8415f57-c680-46d8-899d-df4758b8ed27.png)
+
+
 CIRCUIT DIAGRAM
+
+![image](https://user-images.githubusercontent.com/120296738/215818026-6e4ce68a-d2f0-4ec3-bd21-e73142d0e085.png)
 
 
