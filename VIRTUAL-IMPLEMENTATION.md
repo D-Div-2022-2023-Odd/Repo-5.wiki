@@ -28,7 +28,11 @@ CIRCUIT DIAGRAM
 
 
 bill of materials
+
 ![image](https://user-images.githubusercontent.com/120296738/215818522-3f1fc771-bc66-4adc-8b03-d48ee50b669c.png)
 
+Flow chart
+
+![image](https://user-images.githubusercontent.com/120296738/215951068-2443d57e-590f-4146-a565-a948a3cf709b.png)
 
 
