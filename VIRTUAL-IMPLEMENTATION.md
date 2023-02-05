@@ -5,6 +5,9 @@ CIRCUTR DIAGRAM
 ![CIRCUTE](https://user-images.githubusercontent.com/120158743/215810601-f25afc91-e70b-40b5-81e8-1ad964e90695.png)
 3D MODEL SYSTEM
 ![Screenshot (5)](https://user-images.githubusercontent.com/120158743/215811142-422b9921-7743-40bd-9ca1-8ce3fabcdb3a.png)
+STAND 
+![Screenshot (7)](https://user-images.githubusercontent.com/120158743/216818193-a62df5a0-238a-407c-af52-6d17ee8bc996.png)
+
 BILL OF MATERIAL
 ![Screenshot (6)](https://user-images.githubusercontent.com/120158743/215811337-523a9e5e-56f8-488e-8f52-41931d7a0598.png)
 
