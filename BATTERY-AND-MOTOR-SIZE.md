@@ -11,14 +11,4 @@
  9.  N= Revolutions per minute(speed)
 10.  T= Load Torque in kg-cm
 
-    
-![bill1](https://user-images.githubusercontent.com/120375672/215780855-3d6b7b1c-9ace-4411-a2f1-6bfdfdd9848d.png)
-
- 
- # 6.2 Battery sizing
- 
-![battery](https://user-images.githubusercontent.com/120375672/215793408-e167f88f-2813-4623-a424-1b8c44190d18.png)
-
-# 6.3 battery sizing
-![image](https://user-images.githubusercontent.com/120296738/218197050-784e6c18-bedc-4079-a0cb-b078425132fb.png)
 
