@@ -12,3 +12,4 @@
 10.  T= Load Torque in kg-cm
 
 
+![image](https://user-images.githubusercontent.com/120296738/218526073-1c8a5360-897e-420d-86bd-3a7464dec869.png)
